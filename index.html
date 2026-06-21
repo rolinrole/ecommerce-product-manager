@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>E-Commerce Product Manager</h1>
+  <p>Product catalog, inventory, and marketplace dashboard</p>
+</header>
+
+<main>
+  <section class="metrics">
+    <div class="card"><h3>Total Products</h3><p id="totalProducts">0</p></div>
+    <div class="card"><h3>Active</h3><p id="activeProducts">0</p></div>
+    <div class="card"><h3>Low Inventory</h3><p id="lowInventory">0</p></div>
+    <div class="card"><h3>Out of Stock</h3><p id="outOfStock">0</p></div>
+  </section>
+
+  <section>
+    <h2>Add Product</h2>
+    <input type="text" id="productName" placeholder="Product name">
+    <input type="text" id="brand" placeholder="Brand">
+    <input type="text" id="upc" placeholder="UPC">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="inventory" placeholder="Inventory">
+    <button onclick="addProduct()">Add Product</button>
+  </section>
+
+  <section>
+    <h2>Search Products</h2>
+    <input type="text" id="searchInput" placeholder="Search by product, brand, UPC, or category">
+  </section>
+
+  <section>
+    <h2>Product Catalog</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Brand</th>
+          <th>UPC</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Inventory</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="productTable"></tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <p>Created by Rolando Gonzalez | HTML, CSS, JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
